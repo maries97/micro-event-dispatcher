@@ -1,0 +1,6 @@
+# maries97 local ignores (182683)
+node_modules/
+dist/
+*.tsbuildinfo
+.env.local
+coverage/
